@@ -1,3 +1,5 @@
+
+
 # react-native-rolling-bar
 
 Rolling bar UI component for [React Native](https://github.com/facebook/react-native/).
@@ -42,17 +44,17 @@ import RollingBar from 'react-native-rolling-bar';
 
 2. As a transition content
 ```jsx
-import RollingContent from 'react-native-rolling-bar';
+import RollingBar from 'react-native-rolling-bar';
 
 // ...
 
   <YourBarComponent>
     // Without default style, you can also put the RollingBar inside your bar component.
-    <RollingContent interval={3000} defaultStyle={false} customStyle={yourStyle}>
+    <RollingBar interval={3000} defaultStyle={false} customStyle={yourStyle}>
       <ChildOne />
       <ChildTwo />
       ...
-    </RollingContent>
+    </RollingBar>
   </YourBarComponent>
 ```
 
